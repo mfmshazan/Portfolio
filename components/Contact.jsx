@@ -12,7 +12,7 @@ import { FaPhoneAlt, FaEnvelope, FaMapMarkerAlt } from "react-icons/fa";
 
 const contactInfo = [
   { icon: <FaPhoneAlt />, title: "Phone", description: "+94 769157565" },
-  { icon: <FaEnvelope />, title: "Email", description: "faslanshazan23@gmail.com" },
+  { icon: <FaEnvelope />, title: "Email", description: "shazanfaslan23@gmail.com" },
   {
     icon: <FaMapMarkerAlt />,
     title: "Location",

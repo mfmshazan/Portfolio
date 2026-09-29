@@ -170,8 +170,8 @@ const Hero = () => {
 
           <div className="hero-fade mt-10 flex flex-col items-start gap-6 sm:flex-row sm:items-center">
             <a
-              href="/images/Shazan_CV.pdf"
-              download="Shazan_CV.pdf"
+              href="/Shazan-CV.pdf"
+              download="Shazan-CV.pdf"
               className="group inline-flex items-center gap-3 rounded-full border border-emerald-400/40 bg-emerald-400/5 px-6 py-3 font-primary text-xs uppercase tracking-[0.2em] text-emerald-300 transition-all duration-300 hover:border-emerald-400 hover:bg-emerald-400/10"
             >
               <span className="h-1.5 w-1.5 rounded-full bg-emerald-400 transition-transform group-hover:scale-150" />

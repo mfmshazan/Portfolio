@@ -8,7 +8,7 @@ import { SiGmail } from 'react-icons/si'
 const socials = [
     {icon:<FaGithub/>, path: "https://github.com/mfmshazan"},
     {icon:<FaLinkedin/>, path: "https://www.linkedin.com/in/shazan-faslan-4264a3334"},
-    {icon:<SiGmail/>, path: "mailto:faslanshazan23@gmail.com"}
+    {icon:<SiGmail/>, path: "mailto:shazanfaslan23@gmail.com"}
 ]
 const Social = ({containerStyles, iconStyles }) => {
   return (
