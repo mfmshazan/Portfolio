@@ -30,10 +30,17 @@ const Hero = () => {
     return () => clearInterval(id);
   }, []);
 
-  // Reactive green lines — light up near the cursor, fade back out
+  // Reactive green lines — light up near the cursor, fade back out.
+  // Desktop only: touch devices fire synthetic mouse events on tap, which
+  // would make lines glow when the user touches the hero. Skip them there.
   useEffect(() => {
     const section = sectionRef.current;
     if (!section) return;
+
+    const canHover =
+      typeof window !== "undefined" &&
+      window.matchMedia("(hover: hover) and (pointer: fine)").matches;
+    if (!canHover) return;
 
     // Per-line quick setters for buttery-smooth updates
     const setters = lineRefs.current.map((el) =>
